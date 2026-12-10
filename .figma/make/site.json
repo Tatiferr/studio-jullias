@@ -1,0 +1,10 @@
+{
+  "description": "Conheça os serviços de beleza, cabelos, massagem, drenagem e Pilates do Studio Jullia’s, explore resultados e depoimentos e agende seu atendimento.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
