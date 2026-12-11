@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 
 const whatsappLink =
-  "https://wa.me/?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20no%20Studio%20Jullia%27s.";
+  "https://wa.me/5511945008616?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20no%20Studio%20Jullia%27s.";
+
 const instagramHighlightLink =
   "https://www.instagram.com/s/aGlnaGxpZ2h0OjE3ODY2OTg0NjgzNjM5NjQy?story_media_id=3964558611431104520_7875808514&dmpr=MXZnbGFpMXdyYzNveg==";
 
