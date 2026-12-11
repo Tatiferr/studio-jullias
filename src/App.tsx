@@ -149,10 +149,9 @@ const services = [
     icon: "hair" as IconName,
     title: "Cachos Renovados",
     text: "Corte, coloração, tratamentos capilares e revitalização especializada para cabelos cacheados.",
-    instagramLink: "https://scontent.cdninstagram.com/v/t51.82787-15/758752918_18328934749256515_475808100329309701_n.webp?stp=c0.5x0.5f_dst-jpg_e35_p150x150_tt6_u&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiU1RPUlkuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=rXtiyThNkYAQ7kNvwH9AZnl&_nc_oc=AdoXrt0bw4eXybNohy_l4tk6jUPGOO9tsMbD4IAlj0kpaEzgual8VTVuqrRDPMP2FxuGL2fNC1C8Pq5DDxprmZsf&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=Pg_x-XGG-TdEKQdhxgvGkg&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVEGfWnDvnhxszxzWTfgPC4r1xVHBpluge2Zy8xoBlq_g&oe=6B20C975",  
+    instagramLink: "https://instagram.com",
   },
   {
-
     icon: "massage" as IconName,
     title: "Massagem & Drenagem",
     text: "Massagem relaxante, drenagem linfática e terapias corporais para aliviar as tensões.",
@@ -177,6 +176,7 @@ const services = [
     instagramLink: "https://instagram.com",
   },
 ];
+
 
 
 const results = [
